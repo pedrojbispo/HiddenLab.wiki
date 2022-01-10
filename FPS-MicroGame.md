@@ -1,0 +1,1 @@
+Na realização do projecto FPS microgame, foi desenlvolvido map design, usando um plugin chamado ProBuilder, que me permitei modelar map como fosse feito software de modulação 3D, tipo Blender.
