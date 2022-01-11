@@ -5,4 +5,3 @@ Todos conceitos do Kart microgame for usados, em termos de menu existe um level 
 ### Como usar o Probuilder
 
 Se o probuilder não estiver ativo, tem se de ir ao package manager do unity e ativar. 
-![test](https://imgur.com/a/fCtV5SU)
