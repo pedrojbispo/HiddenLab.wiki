@@ -14,3 +14,7 @@ Como pedido no trabalho a verção instragram é uma semlhante ao do TIFF, so qu
 Para este projecto eu usei o Adobe Premier para editar o video, Adobe After Effets para criar um efeito de audio e por fim o audacity para voz.
 O efeito de voz feito no AE é simple eu sei o efeito Audio Waveform, que da mimica da waveform do audio que neste caso é a minha voz gravada no audacity.
 No Premier, fiz calibraçaão da cor, fazer cenas crossadas fazendo uma transição rapida e suave entre cenas, fiz fades to black, utilizei keyshapes para manipular opacidades e volumes de audio. 
+Tutorias uties:
+https://youtu.be/xZaInjWInR0
+https://youtu.be/iJimO9Oftqo
+https://youtu.be/ZdTY6WxhI4Y
