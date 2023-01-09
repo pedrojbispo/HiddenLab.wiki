@@ -1,8 +1,35 @@
 # Definção do projecto
 Para o ambito da disciplina de Desnvolimento de Intrefaces, o projecto de design de uma intraface envolve 2 fases, o prototipo de baixa fidelidade e alta de fideliade. O meu objectivo é criar um interface para jogo, neste caso um FPS(First Person Shooter)
 
-#Baixa fidelidade
+# Baixa fidelidade
+
+## Main Menus
+Utilizando o Figma como ferramenta para desenvolver os prototipo de de baixa de fidilidade, as imagens abaixo mostra o design realiazado:
+
+![GameWireFrameV1-1](https://user-images.githubusercontent.com/55553435/211300042-a8010a24-397e-4df8-b048-e709f73c8258.png)
+
+Main menu, na abretura do jogo pela primeira ou sem ficheiros de save game, este menu aparace, em permite o utlizador navegar pelas diferenes opções. 
+
+![GameWireFrameV1-2](https://user-images.githubusercontent.com/55553435/211300075-ff07c078-6aa5-4a11-8f55-e52725f7fe40.png)
+
+Main menu, na abretura do jogo quando existe ficheiros de save game que guardam o progresso do jogador, este menu aparace em permite o utlizador navegar pelas diferenes opções.
+
+![GameWireFrameV1-3](https://user-images.githubusercontent.com/55553435/211300085-fe779924-79fa-4f38-9fd6-e3c314aaf812.png)
+
+![GameWireFrameV1-4](https://user-images.githubusercontent.com/55553435/211300102-5044a163-82d6-4e83-8f30-9e8d0fff5f23.png)
+
+Os 2 menus assim, sao versões alternativas, como base em jogos retro.
+
+![GameWireFrameV1-5](https://user-images.githubusercontent.com/55553435/211300111-bf96d0a1-7f44-4cf2-bb53-bc0c360c239d.png)
 
 
 
-#Alta de fideliade
+![GameWireFrameV1-6](https://user-images.githubusercontent.com/55553435/211300118-da8fc392-38d9-45bc-a4b5-e3818e45c6f1.png)
+
+![GameWireFrameV1-7](https://user-images.githubusercontent.com/55553435/211300130-4019c2dd-381a-4c0e-8a00-c4a8b22b5743.png)
+
+## In Game Menus
+![GameWireFrameV1-8](https://user-images.githubusercontent.com/55553435/211300138-8d1def5d-cc8e-4915-a95d-6e96979a0958.png)
+
+
+# Alta de fideliade
