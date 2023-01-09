@@ -45,5 +45,26 @@ Menu de definições do jogo, se a versão for a retro, este menu substitui o me
 ## In Game Menus
 ![GameWireFrameV1-8](https://user-images.githubusercontent.com/55553435/211300138-8d1def5d-cc8e-4915-a95d-6e96979a0958.png)
 
+Interface do jogo com o seus elementos de UI
+
+***
+![GameWireFrameV1-9](https://user-images.githubusercontent.com/55553435/211304026-bda05d0d-9012-4534-a6b6-6266b20ff72d.png)
+
+Pause Menu, que fica por cima do jogo
+***
+
+![GameWireFrameV1-10](https://user-images.githubusercontent.com/55553435/211304267-3b04d737-c1e3-423e-92d1-2ea468f5bc84.png)
+
+Panel de estasticas do jogo
+***
+
+![GameWireFrameV1-11](https://user-images.githubusercontent.com/55553435/211304296-64a7e017-9aaa-4364-a127-0ff92dd2e6de.png)
+
+Panel de Save Game
+***
+
+![GameWireFrameV1-12](https://user-images.githubusercontent.com/55553435/211304325-679f3d70-befa-4c0d-9e28-fca77bd5cd67.png)
+Panel de definções de jogo 
+
 
 # Alta de fideliade
