@@ -1,1 +1,2 @@
-ToDo
+# Prototipo de Baixa de Fidelidade
+Para o ambito da disciplina de Desnvolimento de Intrefaces, o projecto de design de uma intraface envolve 2 fases, o prototipo de baixa fidelidade e alta de fideliade.
