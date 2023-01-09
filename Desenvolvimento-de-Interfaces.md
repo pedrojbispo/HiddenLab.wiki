@@ -14,19 +14,33 @@ Main menu, na abretura do jogo pela primeira ou sem ficheiros de save game, este
 
 Main menu, na abretura do jogo quando existe ficheiros de save game que guardam o progresso do jogador, este menu aparace em permite o utlizador navegar pelas diferenes opções.
 
+
+***
+
 ![GameWireFrameV1-3](https://user-images.githubusercontent.com/55553435/211300085-fe779924-79fa-4f38-9fd6-e3c314aaf812.png)
 
 ![GameWireFrameV1-4](https://user-images.githubusercontent.com/55553435/211300102-5044a163-82d6-4e83-8f30-9e8d0fff5f23.png)
 
-Os 2 menus assim, sao versões alternativas, como base em jogos retro.
+Os 2 menus a cima, sao versões alternativas, como base em jogos retro.
+
+
+***
 
 ![GameWireFrameV1-5](https://user-images.githubusercontent.com/55553435/211300111-bf96d0a1-7f44-4cf2-bb53-bc0c360c239d.png)
 
+Menu de ficheiros save game, se a versão for a retro, este menu substitui o menu principal, se não é uma pop up window.
 
+***
 
 ![GameWireFrameV1-6](https://user-images.githubusercontent.com/55553435/211300118-da8fc392-38d9-45bc-a4b5-e3818e45c6f1.png)
 
+Menu de seleção de menus, se a versão for a retro, este menu substitui o menu principal, se não é uma pop up window.
+
+***
+
 ![GameWireFrameV1-7](https://user-images.githubusercontent.com/55553435/211300130-4019c2dd-381a-4c0e-8a00-c4a8b22b5743.png)
+
+Menu de definições do jogo, se a versão for a retro, este menu substitui o menu principal, se não é uma pop up window.
 
 ## In Game Menus
 ![GameWireFrameV1-8](https://user-images.githubusercontent.com/55553435/211300138-8d1def5d-cc8e-4915-a95d-6e96979a0958.png)
