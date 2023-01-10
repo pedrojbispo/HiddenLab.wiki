@@ -1,3 +1,25 @@
+# 1. Signifiers
+Em termos de design de interfaces, os **_Signifirs _**são os complementos que completa as _**Affordances**_. A função dos _**Signifirs **_é ajudar o utilizador em excutar tarefas, mesmo que o design seja facil de utilizar, tambem permite melhorar a _**Affordances **_de uma determinada interface.
+
+Existem multiplos cenarios para os _**Signifirs**_, mas na geralinidade das sitações, os _**Signifirs **_ajudam as _**Affordances**_, por muito óbvio que seja de usar um design para uns utilizadores, para outros não e é ai que os _**Signifirs **_entram como acessibilidade e clarificar intrefaces.
+
+***
+
+# 2.Utilizadores de uma plataforma de servidores dedicados publicos
+
+Dada a seguinte plataforma que fornece servidores publicos de jogos. Esta plataforma tem um web page que lista todo os servidores publicos hospedados na plataforma, com _**CubeCoders AMP**_ como backend.
+
+Ao nivel dos Utilizadores:
+
+_**Utilizador Primário**_: Jogadores, são aqueles que atravez do jogo entrão no servidor e usufruem do seviço e tem acesso a lista de servidores para informações, como se ligar ao servidor e se estao ligados ou desligados ou em manutenção.
+_**Utilizador Secundário**_: Gestores, são aqueles que atravez de uma web interface, gerem e configuram os servidores. Ou seja, ligar, desligar, reniciar, atualizar, gerir os ficherios do sistema.
+_**Utilizador Terciário**_: Admistração, são aqueles que tem controle completo da plataforma de hostedagem(criar novas instancias, gerir gestores, configuração da plataforma e muito mais.) e tem controlo sobre o serviço, o servidor e rede que oferece este serviço.
+
+> CubeCoders AMP é um software proprietário para hostedagem de servidores de jogos.
+
+***
+
+
 # Definção do projecto
 Para o ambito da disciplina de Desnvolimento de Intrefaces, o projecto de design de uma intraface envolve 2 fases, o prototipo de baixa fidelidade e alta de fideliade. O meu objectivo é criar um interface para jogo, neste caso um FPS(First Person Shooter)
 
