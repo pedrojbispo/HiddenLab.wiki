@@ -1,7 +1,7 @@
 # 1. Signifiers
-Em termos de design de interfaces, os **_Signifirs _**são os complementos que completa as _**Affordances**_. A função dos _**Signifirs **_é ajudar o utilizador em excutar tarefas, mesmo que o design seja facil de utilizar, tambem permite melhorar a _**Affordances **_de uma determinada interface.
+Em termos de design de interfaces, os **_Signifirs_** são os complementos que completa as _**Affordances**_. A função dos _**Signifirs**_ é ajudar o utilizador em excutar tarefas, mesmo que o design seja facil de utilizar, tambem permite melhorar a _**Affordances**_ de uma determinada interface.
 
-Existem multiplos cenarios para os _**Signifirs**_, mas na geralinidade das sitações, os _**Signifirs **_ajudam as _**Affordances**_, por muito óbvio que seja de usar um design para uns utilizadores, para outros não e é ai que os _**Signifirs **_entram como acessibilidade e clarificar intrefaces.
+Existem multiplos cenarios para os _**Signifirs**_, mas na geralinidade das sitações, os _**Signifirs**_ ajudam as _**Affordances**_, por muito óbvio que seja de usar um design para uns utilizadores, para outros não e é ai que os _**Signifirs**_ entram como acessibilidade e clarificar intrefaces.
 
 ***
 
@@ -12,7 +12,9 @@ Dada a seguinte plataforma que fornece servidores publicos de jogos. Esta plataf
 Ao nivel dos Utilizadores:
 
 _**Utilizador Primário**_: Jogadores, são aqueles que atravez do jogo entrão no servidor e usufruem do seviço e tem acesso a lista de servidores para informações, como se ligar ao servidor e se estao ligados ou desligados ou em manutenção.
+
 _**Utilizador Secundário**_: Gestores, são aqueles que atravez de uma web interface, gerem e configuram os servidores. Ou seja, ligar, desligar, reniciar, atualizar, gerir os ficherios do sistema.
+
 _**Utilizador Terciário**_: Admistração, são aqueles que tem controle completo da plataforma de hostedagem(criar novas instancias, gerir gestores, configuração da plataforma e muito mais.) e tem controlo sobre o serviço, o servidor e rede que oferece este serviço.
 
 > CubeCoders AMP é um software proprietário para hostedagem de servidores de jogos.
