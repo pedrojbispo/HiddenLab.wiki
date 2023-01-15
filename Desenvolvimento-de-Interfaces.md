@@ -92,3 +92,61 @@ Panel de definções de jogo
 
 
 # Alta de fideliade
+
+## Main Menus
+
+![Main Menu2](https://user-images.githubusercontent.com/55553435/212558785-81f985f0-6490-432f-a4b6-b2aa353cec1f.png)
+
+***
+
+![Main Menu Load3](https://user-images.githubusercontent.com/55553435/212558818-e51feebe-a4d2-4fdc-842a-fcdc39659051.png)
+
+***
+
+![Main Menu Map5](https://user-images.githubusercontent.com/55553435/212558823-e08d7190-10d6-4411-ab5a-44a6ff0ff8aa.png)
+
+***
+
+![Main Menu Settings7](https://user-images.githubusercontent.com/55553435/212559974-63d847a6-4df2-41a7-aadb-be1fac742b04.png)
+
+***
+![Main Menu W Continue1](https://user-images.githubusercontent.com/55553435/212560211-fac5dfbe-b2e2-426d-a9fb-79063f3cbe64.png)
+
+***
+![Main Menu W Load3](https://user-images.githubusercontent.com/55553435/212560214-489eb263-aba5-450e-b25a-c9c8640c1250.png)
+
+***
+
+![Main Menu W Map4](https://user-images.githubusercontent.com/55553435/212560550-0c4fb6ca-4d90-4168-9837-269e5562ca05.png)
+
+***
+![Main Menu W Settings6](https://user-images.githubusercontent.com/55553435/212561394-af795253-adc0-4dd0-8cd7-1293d58df258.png)
+
+***
+
+## In Game
+![Game9](https://user-images.githubusercontent.com/55553435/212561470-c60439ad-b91b-4bfb-9014-d176d03234a9.png)
+
+***
+![Game Pause10](https://user-images.githubusercontent.com/55553435/212561479-eb9f3db0-8a34-4faf-8f95-84736558ea7d.png)
+
+***
+
+![Game Pause Stats11](https://user-images.githubusercontent.com/55553435/212561488-ed0aa853-acd8-4d21-b507-6f833f65ef79.png)
+
+***
+![Game Pause Load13](https://user-images.githubusercontent.com/55553435/212561535-8010bfb7-2b49-4046-89b2-f056b25388fe.png)
+
+***
+
+![Game Pause Load12](https://user-images.githubusercontent.com/55553435/212561540-d7a9a107-5bf3-4aed-ad7d-2a0c5da8e4ed.png)
+
+***
+![Game Pause Settings14](https://user-images.githubusercontent.com/55553435/212561548-3d3a842a-bc12-4231-8f8b-cd38e5433926.png)
+
+
+***
+
+Figma Flow: https://www.figma.com/proto/sTnabDg90D2uy9aCFW284f/GameWireFrameV1High?embed_host=share&kind=&node-id=9%3A81&page-id=0%3A1&scaling=contain&show-proto-sidebar=1&starting-point-node-id=9%3A81&viewport=494%2C564%2C0.18
+
+Assets Used Source: https://game-icons.net/
